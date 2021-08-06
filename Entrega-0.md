@@ -1,6 +1,6 @@
 **1. Integrantes y repositorio:**
-Integrantes: Paula Cassina, Florencia Giay y Gonzalo Knoll.
-Repositorio: https://github.com/FlorenciaGiay/TP_IngWeb_Cassina_Giay_Knoll.git
+* Integrantes: Paula Cassina, Florencia Giay y Gonzalo Knoll.
+* Repositorio: https://github.com/FlorenciaGiay/TP_IngWeb_Cassina_Giay_Knoll.git
 
 **2. Validación de la idea:** Proponer en el grupo de la cátedra una idea de aplicación/sitio/comunidad que quieran desarrollar durante el transcurso de la asignatura. Los docentes tienen que aceptar la idea.
 
