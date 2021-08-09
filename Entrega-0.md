@@ -3,8 +3,11 @@
 * Repositorio: https://github.com/FlorenciaGiay/TP_IngWeb_Cassina_Giay_Knoll.git
 
 ### **2. Validación de la idea:** ###
-Proponer en el grupo de la cátedra una idea de aplicación/sitio/comunidad que quieran desarrollar durante el transcurso de la asignatura. Los docentes tienen que aceptar la idea.
-* Idea de aplicación:
+
+Nuestra idea para el sitio web consiste en una página para publicar avisos de mascotas perdidas o de mascotas encontradas, junto con fotos, descripción de los animales y contacto. Las mascotas abarcarían solo a perros y gatos. También quisiéramos incorporar una sección para publicar anuncios de adopción. Y finalmente un apartado informativo donde se muestren los cuidados principales que requieren las mascotas y otros tips cuya fuente de información sea segura.
+
+Incorporaríamos el registro de usuarios y filtros de búsqueda como por ejemplo, por color de pelo, por tamaño, etc. La publicación de perdidos o de adopción sería solo para usuarios registrados mientras que la búsqueda y visualización no requerirá el registro. Con respecto al apartado informativo, esto solo sería manejado por los administradores de la página y consistiría en videos, artículos y recomendaciones relacionadas, que se irán actualizando cada cierto tiempo. 
+
 
 ### **3. Revisión previa:** ###
 
