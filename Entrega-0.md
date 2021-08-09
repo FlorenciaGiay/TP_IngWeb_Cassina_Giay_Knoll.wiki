@@ -7,40 +7,40 @@ Proponer en el grupo de la cátedra una idea de aplicación/sitio/comunidad que 
 * Idea de aplicación:
 
 ### **3. Revisión previa:** ###
-Se debe realizar una investigación de las entregas de los grupos del año previo (pueden encontrar los enlaces a los sitios desplegados en esta misma wiki) y por cada grupo se debe indicar al menos algo positivo y algo negativo. Por último, se debe elaborar un ranking decreciente de acuerdo a una valoración personal de todos los integrantes del grupo. Nota: en caso de encontrar algún inconveniente detallar de qué se trata y no incluir el grupo en el ranking.
-Grupo 1 (https://mylittlepixel.herokuapp.com/):
-* Positivo:
-* Negativo:
 
-Grupo 2 (http://jaguarun.herokuapp.com/):
-* Positivo:
-* Negativo:
+Grupo 1: MyLittlePixel
+* Positivo: las recomendaciones a la hora de elegir una contraseña, y que no permita el registro si la misma es de pocos caracteres o muy común. También consideramos que tiene un estilo gráfico atractivo e interesante.
+* Negativo: no pudimos concretar el registro de usuario ya que la página muestra un error de autenticación. Las reglas del juego nos resultaron confusas, sin embargo, creemos que si hubiésemos podido probarlo quizás habríamos podido comprender mejor.
 
-Grupo 3 (https://leelo-iw.herokuapp.com/):
-* Positivo:
-* Negativo:
+Grupo 2: Jaguarun
+* Positivo: buena organización de la información, explicación de como usar el sitio antes de su uso. También es posible acceder a la mayor parte de la información sin necesidad de registro previo. La idea de querer controlar el hecho de que no se publiquen rutinas peligrosas nos pareció muy bueno (no pudimos comprobar la funcionalidad pero valoramos la idea).
+* Negativo: no pudimos concretar el registro de usuario ya que la página muestra un error de autenticación. La búsqueda de equipos no funciona ya que se muestran algunos equipos registrados pero al usar la barra de búsqueda no aparecen. 
 
-Grupo 4 (https://elencuentro.herokuapp.com/):
-* Positivo:
-* Negativo:
+Grupo 3: Leelo
+* Positivo: brinda la opción de poder ingresar a través de una cuenta de Google. Tiene botones con acceso directo hacia páginas de compra de los libros (como Mercado Libre o Amazon).
+* Negativo: no pudimos concretar el registro de usuario ya que la página siempre muestra un error de autenticación. Existen cosas dentro de la página que no hacen lo que deberían, como por ejemplo ingresar como visitante, acceder a la sección de “Grupos” o marcar correctamente la sección seleccionada. Estilo gráfico poco atractivo.
 
-Grupo 5 (https://webchat-ucse.herokuapp.com/):
-* Positivo:
-* Negativo:
+Grupo 4: El Encuentro
+* Positivo: permite leer las recetas sin la necesidad de registrarse. Diseño visual simple pero llamativo. También nos pareció una muy buena idea la implementación de likes.
+* Negativo: no pudimos concretar el registro de usuario ya que la página siempre muestra un error de autenticación. En el registro, la distribución de labels y textboxs está un poco desfasada. La idea es bastante común ya que existen muchísimas páginas para subir recetas.
 
-Grupo 6 (http://vivisencarpa.herokuapp.com/):
-* Positivo:
-* Negativo:
+Grupo 5: webChat!
+* Positivo: la posibilidad de guardar chats nos pareció interesante (pero no pudimos comprobar dicha funcionalidad). Interfaz gráfica amigable e intuitiva, el sitio es fácil de usar.
+* Negativo: no pudimos concretar el registro de usuario ya que la página siempre muestra un error de autenticación. No funciona el acceso a las etiquetas desde el perfil de los usuarios.
 
-Grupo 7 (http://comunidadeducativa.herokuapp.com/):
-* Positivo:
-* Negativo:
+Grupo 6: Vivis en carpa
+* Positivo: mejor diseño gráfico de todos los grupos. Incorpora el uso de comentarios en las distintas publicaciones de campings. Permite ver y buscar campings a pesar de no estar registrado.
+* Negativo: no pudimos concretar el registro de usuario ya que la página siempre muestra un error de autenticación. La barra de búsqueda para buscar campings no funciona.
+
+Grupo 7: Comunidad Educativa
+* Positivo: nos resultó interesante que cada publicación ya tenga el precio del curso a la vista.
+* Negativo: no pudimos concretar el registro de usuario ya que la página siempre muestra un error de autenticación. Interfaz gráfica poco amigable. A simple vista tiene pocas funcionalidades (aunque no pudimos probar la página ingresando con un usuario como para verificar esto).
 
 Ranking:
-1. Grupo
-1. Grupo
-1. Grupo
-1. Grupo
-1. Grupo
-1. Grupo
-1. Grupo
+1. Jaguarun (grupo 2).
+1. Vivis en carpa (grupo 6).
+1. webChat! (frupo 5).
+1. Leelo (grupo 3).
+1. El Encuentro (grupo 4).
+1. MyLittlePixel (grupo 1).
+1. Comunidad Educativa (grupo 7).
